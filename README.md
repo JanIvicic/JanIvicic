@@ -1,5 +1,5 @@
 # Hi, I'm Ján 👋
-### **🎓 Student. 🚀 Leader. 🎤 Event Organizer. 🧑‍💻 Developer. 🔥 Youth Leader.**</p>
+### **🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Leader.**</p>
 
 ---
 

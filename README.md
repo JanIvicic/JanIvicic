@@ -44,8 +44,8 @@ Some of my achievements include:
 
 - 🥈 Two-time participant in the **Slovak National Round of the Secondary School Research Competition (SOČ)**
 - 🥉 3rd place in **Kockáč roka 2026**
-- 🏅 Bronze Award holder of **The Duke of Edinburgh's International Award (DofE)**
-- 🚀 Currently working toward the **Silver DofE Award**
+- 🏅 Bronze and Silver Award holder of **The Duke of Edinburgh's International Award (DofE)**
+- 🚀 Currently working toward the **Gold DofE Award**
 
 ## 🌍 My goal
 

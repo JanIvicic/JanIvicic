@@ -1,61 +1,44 @@
-# Hi, I'm Ján 👋
-### **🎓 Student. 🚀 Leader. 🎨 Creator. 🎤 Event manager. 🧑‍💻 Programmer. 🔥 Youth Leader.**</p>
+# 👋 Hi, I'm Jan!
 
----
+I'm a secondary school student from Bratislava, Slovakia, passionate about **leadership, creativity, technology and bringing people together**.
 
-I'm a student at an eight-year grammar school in Bratislava, Slovakia. School is only one part of what I do—I'm passionate about building projects, leading teams, organizing events, and turning ideas into meaningful initiatives that make a positive impact. 🚀
+I enjoy turning ideas into real projects, organising activities, building things and finding ways to make a positive impact on the people around me. I'm always curious, eager to learn and open to new challenges. 🚀
 
-## 🌱 What I'm interested in
+## 🌱 Leadership & Community
 
-I enjoy exploring a wide range of fields, including:
+For four years, I was a student leader of the Green School Committee at my school, working on environmental projects and initiatives to make our school and its surroundings a better place. I also had the opportunity to present our work beyond the school community, including at the ZA zelený KRAJ festival in Žilina.
 
-- 🌍 Environmental sustainability
-- 💻 Programming & web development
-- 🎥 Video production
-- 🤝 Community building & leadership
-- 📚 Education
-- 🧠 Mathematics & problem solving
+I'm also a **Salesian youth animator at Mamateyka**, where I work with children and young people. I lead a weekly group for third-grade boys, organise activities and help write and perform short plays during children's Masses. These experiences have taught me a lot about teamwork, responsibility, communication and creating an environment where everyone feels welcome. 🤝
 
-What fascinates me most is combining technology, creativity, and teamwork into projects that create real value.
+## 🎨 Creativity & Events
 
-## 🌿 Leadership
+I enjoy coming up with ideas, organising events and bringing people together around projects that matter. From planning activities and writing scripts to video production and creative work, I like being involved in the whole process – from the first idea to the final result.
 
-For the past four years, I've been serving as the student leader of the **Eco School Committee** at my school. Together with an amazing team, we've organized environmental projects and initiatives that improve both our school and the surrounding community.
+## 🧑‍💻 Technology & Development
 
-One of our highlights was being invited to speak at the **ZA zelený KRAJ Festival** in Žilina, where we participated in a panel discussion about sustainable transportation and presented our projects.
+I'm interested in programming, web development and exploring new technologies. I enjoy building websites, experimenting with new tools and finding practical ways to turn ideas into digital solutions.
 
-This experience has taught me that leadership isn't just about organizing tasks—it's about creating an environment where people feel welcomed, heard, trusted, and motivated. Over the years, I've learned how important open communication, delegation, teamwork, and adapting to different personalities are when working toward a shared goal.
+I'm also interested in mathematics, logical thinking and problem-solving. I believe some of the most interesting projects happen when technology and creativity come together.
 
-## 🔥 Volunteering
+## 🏅 Achievements
 
-I'm also a **Salesian youth animator and volunteer**, working with children and teenagers.
+A few milestones I'm proud of:
 
-This role continually reminds me of the power of community and how even small everyday actions can have a lasting impact on people's lives. I enjoy creating spaces where others can grow, feel accepted, and discover their potential.
+- Twice participated in the national round of the **Secondary School Research and Development Competition (SOČ)**.
+- **3rd place** in Kockáč roka 2026.
+- Finalist in the **International Youth Math Challenge (IYMC) 2024**.
+- **DofE Bronze & Silver Award** – currently working towards Gold.
+- And more...
 
-## 💻 Technology
+## ✨ A Little More About Me
 
-Alongside my community work, I spend a lot of time programming, building websites, creating videos, and solving mathematical problems.
+I believe that the best things happen when people, ideas and different skills come together. I don't want to simply watch things happen – I want to be involved, create opportunities, bring people together and make things happen.
 
-I enjoy using technology to solve real-world problems and bring creative ideas to life.
+**I build. I create. I connect. And I'm always looking for what's next.** 🌍
 
-## 🏆 Achievements
-
-Some of my achievements include:
-
-- 🥈 Two-time participant in the **Slovak National Round of the Secondary School Research Competition (SOČ)**
-- 🥉 3rd place in **Kockáč roka 2026**
-- 🏅 Bronze and Silver Award holder of **The Duke of Edinburgh's International Award (DofE)**
-- 🚀 Currently working toward the **Gold DofE Award**
-
-## 🌍 My goal
-
-If I had to describe myself in one sentence, I'd say that I enjoy connecting technology, creativity, education, and people to build projects that make a real difference.
-
-I don't want to simply observe the world around me — I want to actively shape it and leave it a little better than I found it. ✨
 
 ## 📫 Let's Connect
 
 Feel free to reach out if you'd like to collaborate, discuss ideas, or simply say hi!
 
-📧 ivicic.dev@gmail.com
-
+📧 [ivicic.dev@gmail.com](mailto\:ivicic.dev@gmail.com)

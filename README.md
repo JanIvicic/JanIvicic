@@ -32,9 +32,9 @@ A few milestones I'm proud of:
 
 ## ✨ A Little More About Me
 
-I believe that the best things happen when people, ideas and different skills come together. I don't want to simply watch things happen – I want to be involved, create opportunities, bring people together and make things happen.
+I believe that the best things happen when people, ideas and different skills come together. I want to create opportunities and bring people together and make things happen.
 
-**I build. I create. I connect. And I'm always looking for what's next.** 🌍
+**I don't want to simply watch the world around me – I want to be part of shaping it, creating meaningful things and leaving behind more good than I found. 🌍✨**
 
 
 ## 📫 Let's Connect
